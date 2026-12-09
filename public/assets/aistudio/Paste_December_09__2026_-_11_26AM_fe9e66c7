@@ -1,0 +1,1662 @@
+PROMPT PEMBUATAN WEB APP DASHBOARD PEMBELAJARAN INTERAKTIF PAI – MATERI MAWARIS DAN KEADILAN KELUARGA
+
+Bertindaklah sebagai Senior Full-Stack Web Developer, UI/UX Designer, Educational Technology Developer, dan Instructional Designer.
+
+Saya ingin membuat aplikasi web pembelajaran interaktif untuk mata pelajaran Pendidikan Agama Islam dan Budi Pekerti (PAI-BP) kelas XII dengan materi:
+
+BAB 9 – MAWARIS DAN KEADILAN DALAM KELUARGA
+
+Aplikasi digunakan oleh guru dan siswa dalam kegiatan pembelajaran berbasis kelompok dengan pendekatan STEAM-R dan integrasi Koding dan Kecerdasan Artifisial (KKA).
+
+Aplikasi harus dibuat secara profesional, modern, interaktif, responsif, mudah digunakan, dan dapat dihosting pada shared hosting/cPanel.
+
+Jangan hanya membuat desain tampilan. Buat aplikasi yang benar-benar berfungsi, seluruh tombol aktif, formulir dapat menyimpan data, halaman guru dan siswa saling terhubung, serta data dapat tersimpan ke Google Sheets.
+
+1. IDENTITAS APLIKASI
+
+Nama aplikasi:
+
+MAWARIS LEARNING PORTAL
+
+Subjudul:
+
+Interactive Islamic Learning – Mawaris and Family Justice
+
+Identitas pembelajaran:
+
+Mata Pelajaran: Pendidikan Agama Islam dan Budi Pekerti.
+
+Kelas: XII SMA.
+
+Fase: F.
+
+Materi: Mawaris dan Keadilan dalam Keluarga.
+
+Durasi pembelajaran: 50 menit.
+
+Model pembelajaran: Kolaboratif, STEAM-R, dan integrasi KKA.
+
+Guru PAI: Muliayawan Gumilar, M.Pd.
+
+Guru KKA: Muhammad Ridwan Saputra, S.Kom.
+
+Sekolah: SMA Pesantren Terpadu Hayatan Thayyibah.
+
+Gunakan bahasa Indonesia yang baik, jelas, komunikatif, dan mudah dipahami siswa.
+
+2. DESAIN UI/UX – IKUTI GAMBAR REFERENSI
+
+Jadikan gambar referensi dashboard yang saya lampirkan sebagai acuan utama desain.
+
+Buat desain dashboard dengan karakteristik seperti portal ujian profesional:
+
+Sidebar navigasi di sebelah kiri.
+
+Header di bagian atas.
+
+Area konten utama yang luas.
+
+Dashboard berbentuk card modern.
+
+Grafik statistik dan progres pembelajaran.
+
+Ikon yang konsisten.
+
+Tampilan bersih, elegan, dan profesional.
+
+Komposisi informasi yang rapi dan mudah dibaca.
+
+Tema warna:
+
+Primary: Navy Blue / Biru Tua.
+
+Secondary: Royal Blue.
+
+Accent: Gold.
+
+Background: Putih dan abu-abu sangat muda.
+
+Tambahkan sentuhan hijau islami untuk bagian materi keislaman.
+
+Gunakan:
+
+Font Inter atau Poppins.
+
+Lucide Icons.
+
+Border radius modern.
+
+Shadow lembut.
+
+Hover animation.
+
+Smooth transition.
+
+Loading animation.
+
+Progress bar.
+
+Toast notification.
+
+Modal konfirmasi.
+
+Skeleton loading.
+
+Desain harus terlihat seperti produk EdTech profesional, bukan seperti template admin biasa.
+
+Buat dua dashboard berbeda:
+
+Dashboard Guru.
+
+Dashboard Siswa.
+
+Keduanya harus memiliki navigasi dan fitur sesuai hak akses masing-masing.
+
+3. TEKNOLOGI YANG DIGUNAKAN
+
+Buat aplikasi dengan teknologi:
+
+HTML5.
+
+CSS3.
+
+JavaScript Vanilla.
+
+Chart.js untuk grafik.
+
+Lucide Icons.
+
+Google Apps Script sebagai backend.
+
+Google Sheets sebagai database.
+
+Google Slides atau file PPTX sebagai sumber presentasi yang dapat diunggah guru.
+
+Gunakan iframe atau viewer yang sesuai untuk menampilkan presentasi.
+
+Aplikasi harus dapat berjalan pada localhost dan shared hosting/cPanel.
+
+Jangan menggunakan database yang hanya tersimpan sementara di browser untuk mode produksi.
+
+Gunakan struktur file yang rapi dan mudah dikembangkan.
+
+4. SISTEM LOGIN DAN HAK AKSES
+
+Buat dua jenis pengguna:
+
+A. Guru
+
+Guru masuk melalui halaman login guru.
+
+Ketentuan:
+
+Login menggunakan username dan password.
+
+Tidak perlu menggunakan kode akses guru yang membingungkan.
+
+Guru dapat mengelola seluruh aktivitas pembelajaran.
+
+Guru dapat melihat seluruh data siswa dan kelompok.
+
+Guru dapat memulai dan mengakhiri sesi pembelajaran.
+
+Guru dapat memberikan penilaian.
+
+Buat akun guru yang dapat dikonfigurasi melalui pengaturan backend.
+
+B. Siswa
+
+Siswa masuk melalui halaman siswa.
+
+Ketentuan:
+
+Siswa mengisi nama lengkap.
+
+Siswa memilih atau memasukkan kelas.
+
+Siswa memasukkan nama kelompok atau memilih kelompok yang tersedia.
+
+Siswa yang pertama membuat kelompok otomatis menjadi ketua kelompok.
+
+Ketua kelompok dapat menambahkan anggota kelompok.
+
+Anggota dapat melihat kelompoknya sendiri.
+
+Siswa dapat mengakses materi, PPT, LKPD, kalkulator waris, kuis, refleksi, dan nilai.
+
+Buat validasi agar siswa tidak bisa sembarangan mengubah kelompok lain.
+
+5. DASHBOARD GURU
+
+Buat dashboard guru dengan desain seperti gambar referensi.
+
+Bagian header:
+
+Selamat datang, Bapak/Ibu Guru.
+
+Tanggal dan waktu.
+
+Status sesi pembelajaran.
+
+Notifikasi aktivitas siswa.
+
+Foto profil atau avatar guru.
+
+Statistik utama dalam bentuk card:
+
+Total Siswa.
+
+Total Kelompok.
+
+Siswa yang Sudah Mengisi LKPD.
+
+Rata-rata Nilai Kuis.
+
+Kelompok yang Sudah Dinilai.
+
+Progres Pembelajaran.
+
+Tambahkan grafik:
+
+Aktivitas siswa.
+
+Hasil kuis.
+
+Nilai tiap kelompok.
+
+Progres penyelesaian LKPD.
+
+Distribusi nilai siswa.
+
+Tambahkan bagian:
+
+Aktivitas terbaru siswa.
+
+Kelompok belajar.
+
+Status pengerjaan tugas.
+
+Jadwal atau tahapan pembelajaran.
+
+Pengumuman guru.
+
+Semua statistik harus mengambil data aktual dari Google Sheets, bukan angka contoh permanen.
+
+6. DASHBOARD SISWA
+
+Dashboard siswa juga mengikuti gaya desain referensi, tetapi informasi disesuaikan dengan kebutuhan siswa.
+
+Tampilkan:
+
+Selamat datang, nama siswa.
+
+Nama kelompok.
+
+Status sebagai ketua atau anggota.
+
+Nama anggota kelompok.
+
+Progres pembelajaran.
+
+Sisa waktu pembelajaran.
+
+Status LKPD.
+
+Status kuis.
+
+Nilai kelompok.
+
+Hasil refleksi.
+
+Pengumuman guru.
+
+Buat kartu navigasi cepat:
+
+Mulai Belajar.
+
+Materi Pembelajaran.
+
+Presentasi PPT.
+
+LKPD Kelompok.
+
+Kalkulator Waris.
+
+Kuis Interaktif.
+
+Refleksi.
+
+Hasil Penilaian.
+
+Siswa hanya dapat melihat informasi dan hasil yang memang menjadi hak aksesnya.
+
+7. SISTEM KELOMPOK BELAJAR
+
+Buat halaman kelompok belajar.
+
+Halaman guru
+
+Guru dapat melihat daftar kelompok siswa yang sudah dibuat.
+
+Informasi:
+
+Nama kelompok.
+
+Nama ketua kelompok.
+
+Daftar anggota.
+
+Jumlah anggota.
+
+Status aktivitas kelompok.
+
+Status pengumpulan LKPD.
+
+Nilai kelompok.
+
+Guru dapat:
+
+Melihat detail kelompok.
+
+Melihat seluruh anggotanya.
+
+Mengubah nama kelompok jika diperlukan.
+
+Menghapus kelompok dengan konfirmasi.
+
+Melihat aktivitas kelompok.
+
+Halaman siswa
+
+Siswa yang masuk pertama kali dapat membuat kelompok.
+
+Ketua kelompok dapat:
+
+Menentukan nama kelompok.
+
+Menambahkan anggota kelompok.
+
+Menghapus anggota dengan konfirmasi.
+
+Melihat daftar anggota.
+
+Melihat status pengerjaan anggota.
+
+Anggota kelompok dapat:
+
+Melihat nama kelompok.
+
+Melihat nama ketua.
+
+Melihat daftar anggota.
+
+Mengakses LKPD kelompok.
+
+PENTING:
+Pada halaman kelompok belajar siswa, tampilkan kelompok milik siswa tersebut saja, bukan seluruh kelompok sekolah.
+
+Pada halaman guru, tampilkan seluruh kelompok yang sudah terdaftar.
+
+Sediakan validasi agar satu siswa tidak terdaftar dalam beberapa kelompok secara bersamaan.
+
+8. HALAMAN PRESENTASI PPT
+
+Buat halaman khusus bernama:
+
+PRESENTASI PEMBELAJARAN
+
+Halaman ini tersedia untuk guru dan siswa.
+
+Halaman guru
+
+Guru dapat:
+
+Upload file PPT atau PPTX.
+
+Mengganti file presentasi.
+
+Menghapus file presentasi.
+
+Memberikan judul presentasi.
+
+Menambahkan deskripsi.
+
+Mengatur urutan presentasi.
+
+Setelah file diunggah, presentasi harus dapat dibuka langsung di dalam aplikasi.
+
+Jangan hanya menampilkan nama file atau tombol download.
+
+Buat area presentasi yang besar dengan:
+
+Slide viewer.
+
+Tombol slide sebelumnya.
+
+Tombol slide berikutnya.
+
+Nomor halaman.
+
+Tombol fullscreen.
+
+Tombol kembali ke dashboard.
+
+Tampilan layar penuh untuk presentasi.
+
+Jika file PPTX tidak dapat dirender secara langsung di browser, gunakan viewer yang kompatibel atau konversikan ke PDF untuk ditampilkan di dalam halaman aplikasi.
+
+File harus tetap dapat diunduh oleh guru.
+
+Halaman siswa
+
+Siswa dapat melihat presentasi yang diunggah guru.
+
+Siswa tidak dapat mengubah atau menghapus presentasi.
+
+Presentasi yang ditampilkan pada halaman siswa harus sama dengan presentasi yang diunggah guru.
+
+Pastikan file dapat diakses melalui hosting dan tidak hanya menggunakan alamat file lokal komputer guru.
+
+9. TIMER PEMBELAJARAN 50 MENIT
+
+Buat fitur timer pembelajaran yang terintegrasi antara guru dan siswa.
+
+Durasi standar:
+
+50 MENIT
+
+Pembagian waktu:
+
+Tahapan
+
+Durasi
+
+Pendahuluan
+
+7 menit
+
+Memahami
+
+10 menit
+
+Mengaplikasi
+
+18 menit
+
+Merefleksi
+
+10 menit
+
+Penutup
+
+5 menit
+
+Total
+
+50 menit
+
+Halaman guru
+
+Buat timer besar dengan tampilan modern.
+
+Tombol:
+
+Mulai Sesi.
+
+Jeda.
+
+Lanjutkan.
+
+Akhiri Sesi.
+
+Reset Timer.
+
+Ketentuan penting:
+
+Ketika guru menekan tombol MULAI SESI, timer langsung dimulai dan waktu mulai disimpan di Google Sheets.
+
+Semua siswa yang sudah masuk ke sesi dapat melihat timer yang sama secara real-time atau melalui sinkronisasi berkala.
+
+Timer siswa tidak boleh berjalan sendiri-sendiri berdasarkan waktu membuka halaman.
+
+Timer harus menggunakan waktu mulai dan waktu berakhir yang disimpan di server agar tetap sinkron walaupun siswa melakukan refresh halaman.
+
+Ketika guru menjeda timer, timer siswa juga ikut berhenti.
+
+Ketika guru melanjutkan sesi, timer kembali berjalan.
+
+Ketika waktu 50 menit habis, tampilkan notifikasi bahwa pembelajaran telah selesai.
+
+Buat indikator tahapan pembelajaran yang otomatis berubah mengikuti waktu.
+
+10. HALAMAN MATERI PEMBELAJARAN
+
+Buat halaman materi yang lengkap, menarik, dan interaktif.
+
+Halaman materi tersedia untuk guru dan siswa.
+
+Materi tidak boleh hanya berisi ringkasan pendek. Buat materi lebih banyak, terstruktur, dan mendalam, tetapi tetap mudah dipahami siswa kelas XII.
+
+Gunakan:
+
+Kartu materi.
+
+Accordion.
+
+Tab materi.
+
+Ilustrasi.
+
+Diagram.
+
+Tabel.
+
+Contoh kasus.
+
+Infografis.
+
+Ayat Al-Qur'an berbahasa Arab.
+
+Terjemahan.
+
+Penjelasan makna.
+
+Pertanyaan pemantik.
+
+Tampilkan tulisan Arab menggunakan font yang mendukung huruf Arab, seperti Amiri atau Noto Naskh Arabic.
+
+Pastikan arah tulisan Arab RTL (Right to Left), huruf tersambung dengan benar, dan tidak terpotong.
+
+Susunan materi:
+
+MATERI 1 – PENGERTIAN MAWARIS
+
+Jelaskan:
+
+Pengertian mawaris.
+
+Pengertian ilmu faraid.
+
+Pengertian warisan.
+
+Pengertian pewaris.
+
+Pengertian ahli waris.
+
+Pengertian tirkah.
+
+Pengertian harta peninggalan.
+
+Perbedaan hibah, wasiat, dan warisan.
+
+Berikan contoh sederhana yang dekat dengan kehidupan sehari-hari.
+
+MATERI 2 – LANDASAN HUKUM MAWARIS
+
+Jelaskan dasar hukum pembagian warisan dalam Islam.
+
+Masukkan ayat Al-Qur'an berikut:
+
+QS. An-Nisa ayat 7:
+
+﴿لِلرِّجَالِ نَصِيبٌ مِّمَّا تَرَكَ الْوَالِدَانِ وَالْأَقْرَبُونَ وَلِلنِّسَاءِ نَصِيبٌ مِّمَّا تَرَكَ الْوَالِدَانِ وَالْأَقْرَبُونَ مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ ۚ نَصِيبًا مَّفْرُوضًا﴾
+
+QS. An-Nisa ayat 11:
+
+﴿يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنثَيَيْنِ...﴾
+
+QS. An-Nisa ayat 12:
+
+﴿وَلَكُمْ نِصْفُ مَا تَرَكَ أَزْوَاجُكُمْ إِن لَّمْ يَكُن لَّهُنَّ وَلَدٌ...﴾
+
+QS. An-Nisa ayat 176:
+
+﴿يَسْتَفْتُونَكَ قُلِ اللَّهُ يُفْتِيكُمْ فِي الْكَلَالَةِ...﴾
+
+Untuk setiap ayat:
+
+Tampilkan teks Arab.
+
+Tampilkan nama surah dan nomor ayat.
+
+Tampilkan terjemahan bahasa Indonesia.
+
+Berikan penjelasan isi kandungan ayat.
+
+Berikan hubungan ayat dengan prinsip keadilan dalam pembagian warisan.
+
+Pastikan teks Arab dan terjemahan diperiksa dengan sumber Al-Qur'an yang tepercaya. Jangan mengarang teks ayat atau terjemahan.
+
+MATERI 3 – RUKUN DAN SYARAT WARIS
+
+Jelaskan:
+
+Pewaris.
+
+Ahli waris.
+
+Harta warisan.
+
+Sebab-sebab seseorang mendapatkan warisan.
+
+Syarat terjadinya pewarisan.
+
+Hal-hal yang dapat menghalangi seseorang memperoleh warisan.
+
+MATERI 4 – GOLONGAN AHLI WARIS
+
+Jelaskan secara lengkap:
+
+Ashabul Furudh.
+
+Ashabah.
+
+Ahli waris laki-laki.
+
+Ahli waris perempuan.
+
+Hijab dan mahjub.
+
+Buat tabel bagian-bagian warisan yang menjelaskan:
+
+1/2.
+
+1/4.
+
+1/8.
+
+2/3.
+
+1/3.
+
+1/6.
+
+Jelaskan siapa yang berhak menerima setiap bagian beserta syarat-syaratnya.
+
+Jangan menyederhanakan pembagian warisan dengan menghilangkan syarat keberlakuan setiap bagian.
+
+MATERI 5 – TATA CARA PEMBAGIAN WARISAN
+
+Jelaskan urutan pengelolaan harta peninggalan sebelum pembagian warisan.
+
+Bahas:
+
+Identifikasi harta peninggalan.
+
+Pemisahan harta bersama jika relevan.
+
+Penyelesaian biaya pengurusan jenazah secara wajar.
+
+Pelunasan utang pewaris.
+
+Pelaksanaan wasiat yang sah sesuai ketentuan.
+
+Pembagian kepada ahli waris yang berhak.
+
+Buat diagram alur agar siswa mudah memahami prosesnya.
+
+MATERI 6 – CONTOH PERHITUNGAN WARIS
+
+Berikan contoh kasus yang dijelaskan tahap demi tahap.
+
+Contoh:
+Seseorang meninggal dunia dan meninggalkan ahli waris berupa istri, dua anak laki-laki, dan satu anak perempuan.
+
+Harta warisan bersih sebesar Rp160.000.000.
+
+Tampilkan:
+
+Identifikasi ahli waris.
+
+Bagian istri.
+
+Sisa harta.
+
+Pembagian anak laki-laki dan perempuan.
+
+Tabel hasil akhir.
+
+Penjelasan proses perhitungan.
+
+Jelaskan bahwa contoh ini merupakan ilustrasi sesuai asumsi kasus dan bukan rumus universal untuk semua keluarga.
+
+MATERI 7 – MAWARIS DAN KEADILAN KELUARGA
+
+Bahas:
+
+Makna keadilan dalam Islam.
+
+Hak ahli waris.
+
+Tanggung jawab keluarga.
+
+Musyawarah.
+
+Menghindari konflik.
+
+Amanah dan kejujuran.
+
+Empati terhadap anggota keluarga.
+
+MATERI 8 – MAWARIS DALAM KEHIDUPAN MODERN
+
+Bahas:
+
+Harta bersama.
+
+Aset digital.
+
+Rekening dan investasi.
+
+Utang.
+
+Dokumen kepemilikan.
+
+Tantangan pembagian warisan modern.
+
+Literasi digital.
+
+Etika penggunaan teknologi dan AI.
+
+Jelaskan bahwa AI hanya dapat menjadi alat bantu belajar dan perhitungan, bukan pengganti otoritas keagamaan atau ahli yang berkompeten.
+
+MATERI 9 – INTEGRASI KODING DAN KECERDASAN ARTIFISIAL
+
+Berikan pengenalan:
+
+Berpikir komputasional.
+
+Dekomposisi.
+
+Pengenalan pola.
+
+Abstraksi.
+
+Algoritma.
+
+Pseudocode.
+
+Flowchart.
+
+Konsep IF-THEN.
+
+Berikan contoh pseudocode sederhana tentang proses identifikasi ahli waris.
+
+Contoh:
+
+MULAI
+INPUT data pewaris
+INPUT daftar ahli waris
+INPUT harta warisan bersih
+IDENTIFIKASI ahli waris
+PERIKSA syarat dan penghalang waris
+TENTUKAN bagian sesuai ketentuan
+HITUNG pembagian
+TAMPILKAN hasil
+SELESAI
+
+Tekankan bahwa contoh algoritma merupakan simulasi pembelajaran, bukan mesin penetapan hukum waris.
+
+MATERI 10 – NILAI KARAKTER
+
+Masukkan:
+
+Amanah.
+
+Adil.
+
+Tanggung jawab.
+
+Empati.
+
+Kejujuran.
+
+Musyawarah.
+
+Menghormati hak orang lain.
+
+Tambahkan pertanyaan reflektif di akhir setiap materi.
+
+11. HALAMAN KALKULATOR WARIS UMUM
+
+Buat kalkulator waris interaktif yang tersedia untuk guru dan siswa.
+
+Kalkulator ini harus bersifat umum, tidak hanya untuk satu contoh kasus.
+
+Buat form input:
+
+Data Harta
+
+Total harta peninggalan.
+
+Harta bersama jika ada.
+
+Biaya pengurusan jenazah.
+
+Total utang.
+
+Wasiat yang akan diperhitungkan.
+
+Harta warisan bersih.
+
+Data Ahli Waris
+
+Pengguna dapat menambahkan beberapa kategori ahli waris:
+
+Suami.
+
+Istri.
+
+Ayah.
+
+Ibu.
+
+Kakek.
+
+Nenek.
+
+Anak laki-laki.
+
+Anak perempuan.
+
+Cucu laki-laki.
+
+Cucu perempuan.
+
+Saudara laki-laki.
+
+Saudara perempuan.
+
+Ahli waris lain sesuai cakupan aturan yang didukung aplikasi.
+
+Pengguna dapat memasukkan jumlah orang pada setiap kategori.
+
+Hasil Kalkulator
+
+Tampilkan:
+
+Daftar ahli waris.
+
+Status hak waris.
+
+Bagian masing-masing.
+
+Nilai rupiah.
+
+Total pembagian.
+
+Sisa harta.
+
+Penjelasan proses perhitungan.
+
+Buat visualisasi diagram pembagian warisan.
+
+Sediakan tombol:
+
+Hitung Warisan.
+
+Reset.
+
+Simpan Hasil.
+
+Cetak.
+
+Download PDF.
+
+PENTING:
+Kalkulator harus menggunakan aturan faraid yang benar dan dapat diuji dengan berbagai skenario.
+
+Jangan membuat rumus sederhana yang hanya berlaku pada satu kasus.
+
+Perhatikan:
+
+Penghalang waris.
+
+Hijab.
+
+Ashabul furudh.
+
+Ashabah.
+
+Aul.
+
+Radd.
+
+Perbedaan pendapat atau aturan yang perlu ditentukan.
+
+Jika kasus belum didukung, tidak lengkap, ambigu, atau membutuhkan penetapan khusus, jangan mengeluarkan hasil yang seolah-olah pasti benar.
+
+Tampilkan peringatan:
+
+"Perhitungan ini merupakan alat bantu pembelajaran. Hasil perlu diverifikasi oleh ahli faraid atau pihak berwenang sebelum digunakan dalam pembagian warisan nyata."
+
+Buat kalkulator tersedia secara umum untuk semua pengguna yang memiliki akses ke aplikasi, bukan hanya untuk kasus Pak Hendra.
+
+12. HALAMAN LKPD KELOMPOK
+
+Buat LKPD digital yang dapat diisi siswa secara berkelompok.
+
+LKPD harus tersedia untuk siswa dan guru.
+
+Halaman siswa
+
+Isi LKPD:
+
+Identitas kelompok.
+
+Nama ketua.
+
+Daftar anggota.
+
+Judul permasalahan.
+
+Identifikasi masalah.
+
+Analisis kasus.
+
+Identifikasi ahli waris.
+
+Perhitungan pembagian.
+
+Analisis keadilan.
+
+Penerapan berpikir komputasional.
+
+Kesimpulan.
+
+Refleksi kelompok.
+
+Buat input yang mudah digunakan:
+
+Textarea.
+
+Input angka.
+
+Pilihan jawaban.
+
+Tabel.
+
+Upload lampiran jika diperlukan.
+
+Sediakan:
+
+Simpan sementara.
+
+Kirim LKPD.
+
+Edit sebelum batas waktu jika diizinkan guru.
+
+Status pengumpulan.
+
+Halaman guru
+
+Guru dapat melihat hasil aktivitas LKPD seluruh kelompok.
+
+Tampilkan:
+
+Nama kelompok.
+
+Nama ketua.
+
+Anggota kelompok.
+
+Waktu pengisian.
+
+Status LKPD.
+
+Jawaban setiap bagian.
+
+Lampiran.
+
+Riwayat perubahan.
+
+Guru dapat membuka jawaban lengkap setiap kelompok dan memberikan catatan atau umpan balik.
+
+Pastikan data LKPD tersimpan ke Google Sheets.
+
+13. HALAMAN KUIS INTERAKTIF
+
+Buat kuis interaktif untuk menguji pemahaman siswa.
+
+Kuis terdiri dari soal pilihan ganda A, B, C, D, dan E.
+
+Buat minimal 15 soal dengan tingkat kesulitan bervariasi.
+
+Materi kuis:
+
+Pengertian mawaris.
+
+Dalil Al-Qur'an.
+
+Rukun dan syarat waris.
+
+Ashabul Furudh.
+
+Ashabah.
+
+Hijab.
+
+Perhitungan waris.
+
+Prinsip keadilan.
+
+Kasus kehidupan sehari-hari.
+
+Berpikir komputasional.
+
+Analisis kasus HOTS.
+
+Gunakan soal berbasis kasus, bukan hanya hafalan.
+
+Buat:
+
+Satu soal per tampilan.
+
+Nomor soal.
+
+Progress bar.
+
+Timer kuis.
+
+Tombol sebelumnya dan berikutnya.
+
+Penanda soal yang belum dijawab.
+
+Konfirmasi sebelum mengakhiri kuis.
+
+Setelah selesai tampilkan:
+
+Skor.
+
+Jumlah benar.
+
+Jumlah salah.
+
+Persentase.
+
+Pembahasan jawaban.
+
+Status ketuntasan.
+
+Halaman guru
+
+Guru dapat:
+
+Melihat seluruh hasil kuis siswa.
+
+Melihat nama siswa dan kelompok.
+
+Melihat nilai setiap siswa.
+
+Melihat jawaban siswa.
+
+Melihat waktu pengerjaan.
+
+Melihat statistik soal.
+
+Melihat rata-rata kelas.
+
+Mengunduh hasil kuis.
+
+Buat tabel hasil kuis dan grafik nilai.
+
+Hasil kuis harus otomatis tersimpan ke Google Sheets.
+
+14. HALAMAN PENILAIAN KELOMPOK
+
+Halaman ini khusus guru.
+
+Guru melakukan penilaian terhadap setiap kelompok berdasarkan hasil aktivitas LKPD dan proses pembelajaran.
+
+Gunakan rubrik skala 1–4.
+
+Aspek penilaian:
+
+Pemahaman materi mawaris.
+
+Ketepatan analisis ahli waris.
+
+Ketepatan perhitungan.
+
+Kemampuan berpikir komputasional.
+
+Kerja sama kelompok.
+
+Komunikasi dan presentasi.
+
+Sikap amanah dan tanggung jawab.
+
+Buat form penilaian dengan:
+
+Dropdown nilai 1–4.
+
+Kolom catatan guru.
+
+Perhitungan nilai otomatis.
+
+Nilai akhir.
+
+Tombol simpan penilaian.
+
+Guru menilai setiap kelompok secara terpisah.
+
+Nilai akhir kelompok dihitung berdasarkan rubrik yang ditentukan.
+
+Jika diperlukan, guru dapat memberikan nilai individu tambahan.
+
+Halaman siswa
+
+Siswa dapat melihat:
+
+Nilai kelompoknya.
+
+Rincian aspek penilaian.
+
+Catatan guru.
+
+Nilai individu jika tersedia.
+
+Status penilaian.
+
+Siswa tidak boleh mengubah nilai.
+
+15. HALAMAN REFLEKSI
+
+Buat refleksi siswa setelah pembelajaran.
+
+Pertanyaan refleksi:
+
+Apa hal paling penting yang saya pelajari tentang mawaris?
+
+Apa pemahaman baru saya tentang keadilan dalam keluarga?
+
+Bagian materi apa yang paling menantang?
+
+Bagaimana kelompok saya bekerja sama?
+
+Bagaimana teknologi dan KKA membantu proses pembelajaran?
+
+Nilai karakter apa yang akan saya terapkan dalam kehidupan sehari-hari?
+
+Siswa dapat mengisi refleksi secara individu.
+
+Sediakan tombol simpan dan kirim refleksi.
+
+Halaman guru
+
+Guru hanya perlu melihat hasil refleksi siswa.
+
+Tampilkan:
+
+Nama siswa.
+
+Nama kelompok.
+
+Jawaban refleksi.
+
+Waktu pengisian.
+
+Rekap tema jawaban.
+
+Statistik siswa yang sudah mengisi.
+
+Guru dapat membuka detail refleksi setiap siswa.
+
+Sediakan filter berdasarkan kelompok.
+
+16. HALAMAN HASIL PEMBELAJARAN DAN LAPORAN
+
+Buat halaman laporan pembelajaran khusus guru.
+
+Semua data aktivitas harus dikumpulkan di satu tempat.
+
+Tampilkan:
+
+Rekap peserta
+
+Total siswa.
+
+Total kelompok.
+
+Jumlah siswa aktif.
+
+Jumlah siswa yang belum menyelesaikan aktivitas.
+
+Rekap LKPD
+
+Kelompok yang sudah mengumpulkan.
+
+Kelompok yang belum mengumpulkan.
+
+Hasil dan status LKPD.
+
+Nilai atau catatan guru.
+
+Rekap kuis
+
+Nilai setiap siswa.
+
+Nilai tertinggi.
+
+Nilai terendah.
+
+Rata-rata kelas.
+
+Persentase ketuntasan.
+
+Rekap penilaian
+
+Nilai setiap kelompok.
+
+Nilai individu jika ada.
+
+Rincian rubrik.
+
+Catatan guru.
+
+Rekap refleksi
+
+Jumlah siswa yang sudah mengisi.
+
+Jawaban refleksi.
+
+Ringkasan hasil refleksi.
+
+Rekap keseluruhan
+
+Gabungkan:
+
+Aktivitas LKPD.
+
+Nilai kuis.
+
+Penilaian kelompok.
+
+Refleksi.
+
+Progres pembelajaran.
+
+Buat tabel dan grafik yang dapat difilter berdasarkan kelompok dan siswa.
+
+Sediakan fitur:
+
+Export Excel.
+
+Download CSV.
+
+Cetak laporan.
+
+Download PDF.
+
+Semua laporan harus berdasarkan data asli dari Google Sheets.
+
+17. HALAMAN PENGATURAN DAN INTEGRASI GOOGLE SHEETS
+
+Buat halaman pengaturan khusus guru.
+
+Bagian paling penting adalah koneksi Google Sheets.
+
+Buat form:
+
+PENGATURAN KONEKSI GOOGLE SHEETS
+
+Input:
+
+URL Web App Google Apps Script.
+
+ID Spreadsheet jika diperlukan.
+
+Status koneksi.
+
+Tombol Simpan Konfigurasi.
+
+Tombol Tes Koneksi.
+
+Tombol Sinkronisasi.
+
+Tombol Lihat Struktur Database.
+
+Guru dapat memasukkan URL Web App Apps Script langsung melalui halaman pengaturan.
+
+Jangan mengharuskan pengguna mengedit source code untuk mengganti URL koneksi.
+
+Simpan konfigurasi dengan mekanisme yang sesuai dan aman.
+
+Gunakan Google Apps Script sebagai API perantara Google Sheets.
+
+Buat endpoint untuk:
+
+Login guru.
+
+Login siswa.
+
+Membuat sesi.
+
+Mengambil status timer.
+
+Membuat kelompok.
+
+Menambahkan anggota.
+
+Mengambil daftar kelompok.
+
+Mengambil materi.
+
+Mengunggah atau mengelola metadata PPT.
+
+Menyimpan LKPD.
+
+Mengambil LKPD.
+
+Menyimpan hasil kalkulator.
+
+Menyimpan hasil kuis.
+
+Mengambil hasil kuis.
+
+Menyimpan penilaian.
+
+Mengambil penilaian.
+
+Menyimpan refleksi.
+
+Mengambil refleksi.
+
+Mengambil laporan pembelajaran.
+
+Buat struktur Google Sheets dengan sheet:
+
+Users.
+
+Students.
+
+Groups.
+
+GroupMembers.
+
+Sessions.
+
+Materials.
+
+Presentations.
+
+LKPD.
+
+CalculatorHistory.
+
+QuizQuestions.
+
+QuizResults.
+
+GroupAssessments.
+
+IndividualAssessments.
+
+Reflections.
+
+Announcements.
+
+Settings.
+
+ActivityLogs.
+
+Buat fungsi setup otomatis agar semua sheet dapat dibuat secara otomatis jika belum tersedia.
+
+Jangan menyimpan password dalam bentuk teks biasa.
+
+Gunakan validasi server untuk setiap tindakan penting.
+
+Pastikan data guru dan siswa tidak dapat diakses secara bebas hanya dengan mengetahui URL API.
+
+Jangan menaruh kredensial rahasia di JavaScript frontend.
+
+18. HALAMAN PENGUMUMAN
+
+Guru dapat membuat pengumuman pembelajaran.
+
+Fitur:
+
+Tambah pengumuman.
+
+Edit pengumuman.
+
+Hapus pengumuman.
+
+Atur tanggal.
+
+Atur prioritas.
+
+Siswa dapat membaca pengumuman yang dibuat guru.
+
+Tampilkan pengumuman pada dashboard guru dan siswa.
+
+19. FITUR TAMBAHAN
+
+Tambahkan fitur berikut:
+
+Notifikasi aktivitas siswa.
+
+Indikator online/offline.
+
+Status sinkronisasi Google Sheets.
+
+Pencarian siswa.
+
+Filter kelompok.
+
+Pagination tabel.
+
+Konfirmasi penghapusan.
+
+Autosave untuk form yang sesuai.
+
+Responsive mobile.
+
+Dark mode opsional.
+
+Print-friendly layout.
+
+Validasi form.
+
+Penanganan error.
+
+Empty state yang informatif.
+
+Pastikan tidak ada tombol yang hanya menjadi pajangan.
+
+20. KEAMANAN DAN KUALITAS DATA
+
+Pastikan:
+
+Login guru dan siswa memiliki hak akses berbeda.
+
+Siswa tidak bisa membuka halaman administrasi guru.
+
+Siswa tidak bisa mengubah nilai.
+
+Siswa tidak bisa melihat data kelompok lain secara bebas.
+
+Ketua kelompok hanya dapat mengelola anggota kelompoknya.
+
+Guru dapat melihat seluruh kelompok.
+
+Data tidak hilang ketika halaman direfresh.
+
+Data tidak hanya disimpan dalam localStorage.
+
+Semua operasi penting divalidasi oleh backend.
+
+Timer menggunakan waktu server.
+
+Data tersimpan secara konsisten.
+
+Ada penanganan ketika Google Sheets tidak dapat diakses.
+
+Ada pesan kesalahan yang mudah dipahami pengguna.
+
+Untuk file PPT, gunakan penyimpanan file yang benar-benar dapat diakses dari hosting. Jangan hanya menyimpan nama file atau path lokal komputer.
+
+Perhatikan juga batas ukuran file dan jenis file yang diizinkan.
+
+21. STRUKTUR FILE PROJECT
+
+Buat struktur project yang rapi seperti berikut:
+
+mawaris-learning-portal/
+│
+├── index.html
+├── guru.html
+├── siswa.html
+├── login.html
+│
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── dashboard.css
+│   │   └── responsive.css
+│   │
+│   ├── js/
+│   │   ├── app.js
+│   │   ├── auth.js
+│   │   ├── guru.js
+│   │   ├── siswa.js
+│   │   ├── materi.js
+│   │   ├── kelompok.js
+│   │   ├── presentasi.js
+│   │   ├── timer.js
+│   │   ├── lkpd.js
+│   │   ├── kalkulator.js
+│   │   ├── kuis.js
+│   │   ├── penilaian.js
+│   │   ├── refleksi.js
+│   │   ├── laporan.js
+│   │   └── google-sheets.js
+│   │
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+│
+├── uploads/
+│   └── presentations/
+│
+├── google-apps-script/
+│   └── Code.gs
+│
+├── database/
+│   └── struktur_google_sheets.md
+│
+└── README.md
+
+Struktur dapat disesuaikan jika ada pendekatan yang lebih baik, tetapi seluruh fungsi harus tetap terorganisasi.
+
+22. PERSYARATAN HASIL AKHIR
+
+Saya ingin hasil akhir berupa aplikasi yang benar-benar bisa digunakan.
+
+Jangan hanya membuat prototype gambar atau tampilan statis.
+
+Pastikan semua fitur berikut sudah berfungsi:
+
+Login guru.
+
+Login siswa.
+
+Dashboard guru.
+
+Dashboard siswa.
+
+Pembuatan kelompok.
+
+Penambahan anggota oleh ketua kelompok.
+
+Halaman kelompok.
+
+Upload PPT oleh guru.
+
+Presentasi PPT di dalam aplikasi.
+
+Timer 50 menit yang sinkron.
+
+Materi pembelajaran lengkap.
+
+Teks Arab dan terjemahan.
+
+Kalkulator waris umum.
+
+LKPD digital.
+
+Hasil LKPD tampil di guru.
+
+Kuis interaktif.
+
+Hasil kuis tampil di guru.
+
+Penilaian kelompok oleh guru.
+
+Nilai tampil di halaman siswa.
+
+Refleksi siswa.
+
+Hasil refleksi tampil di guru.
+
+Laporan keseluruhan pembelajaran.
+
+Pengaturan URL Google Sheets.
+
+Tes koneksi Google Sheets.
+
+Export laporan.
+
+Responsive desktop, tablet, dan HP.
+
+23. CARA PEMBUATAN
+
+Kerjakan secara bertahap tetapi hasil akhirnya harus menjadi satu aplikasi utuh.
+
+Tahap 1:
+Buat desain UI/UX dan struktur halaman.
+
+Tahap 2:
+Buat sistem autentikasi dan hak akses guru-siswa.
+
+Tahap 3:
+Buat seluruh halaman dashboard dan navigasi.
+
+Tahap 4:
+Buat sistem kelompok belajar.
+
+Tahap 5:
+Buat materi pembelajaran lengkap dan halaman presentasi PPT.
+
+Tahap 6:
+Buat timer 50 menit yang tersinkronisasi.
+
+Tahap 7:
+Buat LKPD, kalkulator waris, dan kuis interaktif.
+
+Tahap 8:
+Buat penilaian kelompok dan refleksi.
+
+Tahap 9:
+Buat laporan pembelajaran.
+
+Tahap 10:
+Integrasikan seluruh data ke Google Sheets melalui Google Apps Script.
+
+Tahap 11:
+Uji semua fitur, perbaiki error, dan pastikan semua tombol berfungsi.
+
+Tahap 12:
+Siapkan file project untuk hosting.
+
+24. OUTPUT YANG HARUS DIBERIKAN
+
+Saya ingin mendapatkan:
+
+Source code aplikasi lengkap.
+
+File HTML, CSS, dan JavaScript.
+
+File Google Apps Script lengkap.
+
+Struktur database Google Sheets.
+
+Panduan membuat dan menghubungkan Google Sheets.
+
+Panduan deployment Google Apps Script.
+
+Panduan upload aplikasi ke hosting/cPanel.
+
+Akun awal guru yang dapat dikonfigurasi.
+
+Contoh data untuk pengujian.
+
+File ZIP project lengkap.
+
+Jika memungkinkan, buat file ZIP yang langsung dapat diunduh.
+
+Jangan memberikan file ZIP yang hanya berisi halaman kosong atau prototype.
+
+Sebelum menyerahkan hasil, lakukan pengujian:
+
+Periksa seluruh file.
+
+Periksa sintaks JavaScript.
+
+Periksa fungsi navigasi.
+
+Periksa koneksi API.
+
+Periksa sinkronisasi timer.
+
+Periksa penyimpanan data.
+
+Periksa upload dan tampilan PPT.
+
+Periksa akses guru dan siswa.
+
+Periksa kalkulator dengan skenario uji yang terdokumentasi.
+
+Jika ada fitur yang belum benar-benar berfungsi, jelaskan dengan jujur dan jangan menyatakan aplikasi sudah siap produksi.
+
+PRIORITAS UTAMA: Buat aplikasi yang memiliki desain dashboard profesional seperti gambar referensi, materi PAI yang lengkap, pengalaman belajar siswa yang interaktif, pengelolaan pembelajaran guru yang mudah, serta integrasi Google Sheets yang benar-benar berjalan.

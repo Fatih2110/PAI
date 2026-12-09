@@ -1,0 +1,6 @@
+{
+  "name": "Mawaris Learning Portal",
+  "description": "Interactive Islamic Learning Portal for PAI-BP Grade XII (Bab 9: Mawaris dan Keadilan dalam Keluarga) with STEAM-R, KKA integration, Faraid calculator, synchronized 50-minute timer, and Google Sheets integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173f35">
+<title>Mawaris Learning Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div id="toast" class="toast"></div>
+<section id="landing" class="landing">
+  <nav class="landing-nav"><div class="brand"><span class="brand-mark">M</span><span>MAWARIS<span class="brand-light"> LEARNING</span></span></div><span class="school-label">SMA PESANTREN TERPADU HAYATAN THAYYIBAH</span></nav>
+  <div class="hero">
+    <div class="hero-copy"><span class="eyebrow">PAI-BP · KELAS XII · FASE F</span><h1>Belajar Mawaris dengan Ilmu,<br><em>Menjaga Keluarga dengan Amanah.</em></h1><p>Ruang belajar digital untuk memahami mawaris, menganalisis keadilan keluarga, dan berkolaborasi melalui teknologi.</p>
+    <div class="hero-actions"><button class="btn btn-primary" onclick="showLogin('guru')"><i data-lucide="graduation-cap"></i> Masuk sebagai Guru</button><button class="btn btn-outline" onclick="showLogin('siswa')"><i data-lucide="users"></i> Masuk sebagai Siswa</button></div>
+    <div class="hero-meta"><span><i data-lucide="book-open"></i> Bab 9 Mawaris</span><span><i data-lucide="clock"></i> PBL · STEAMR</span><span><i data-lucide="cloud"></i> Google Sheets</span></div></div>
+    <div class="hero-art"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-card"><span class="art-icon">۞</span><span class="art-arabic">العلم أمانة</span><b>Ilmu · Adil · Amanah</b><small>Menjaga hak, menyatukan hati</small></div><div class="floating-note note-top">01 <span>Memahami</span></div><div class="floating-note note-bottom">02 <span>Mengaplikasi</span></div></div>
+  </div>
+  <footer class="landing-footer">© 2026 · MAWARIS LEARNING DASHBOARD <span>Dirancang untuk pembelajaran bermakna</span></footer>
+</section>
+
+<section id="login-screen" class="login-screen hidden">
+  <div class="login-panel"><button class="back-link" onclick="backHome()"><i data-lucide="arrow-left"></i> Kembali</button><div class="brand"><span class="brand-mark">M</span><span>MAWARIS<span class="brand-light"> LEARNING</span></span></div>
+  <span id="login-eyebrow" class="eyebrow">RUANG GURU</span><h2 id="login-title">Selamat datang kembali</h2><p id="login-desc">Masuk untuk mengelola pembelajaran.</p>
+  <form id="login-form" onsubmit="handleLogin(event)">
+    <div id="teacher-field" class="field"><label>Kode akses guru</label><input id="teacher-code" type="password" placeholder="Masukkan kode akses" autocomplete="current-password"></div>
+    <div id="student-fields" class="hidden">
+      <div class="field"><label>Nama lengkap</label><input id="student-name" placeholder="Nama lengkap siswa"></div>
+      <div class="field"><label>Kelas</label><input id="student-class" placeholder="Contoh: XII IPA 1"></div>
+      <div class="field"><label>Kode sesi dari guru</label><input id="session-code" placeholder="Contoh: MW-ABC123"></div>
+      <div class="field"><label>Nama kelompok</label><input id="group-name" placeholder="Contoh: Kelompok 1"></div>
+    </div>
+    <button class="btn btn-primary btn-wide" type="submit" id="login-submit">Masuk ke Dashboard <i data-lucide="arrow-right"></i></button>
+  </form><p class="login-note"><i data-lucide="shield-check"></i> Data pembelajaran disimpan melalui Google Sheets setelah backend dikonfigurasi.</p></div>
+  <div class="login-aside"><span class="eyebrow">PAI-BP · FIKIH</span><h2>“Mawaris menjaga hak dengan ilmu, dan menjaga persaudaraan dengan amanah.”</h2><p>Belajar memahami ketentuan, memeriksa fakta, dan bermusyawarah dengan adab.</p><div class="aside-bottom">SMA Pesantren Terpadu Hayatan Thayyibah · Sukabumi</div></div>
+</section>
+
+<div id="app" class="app hidden">
+<aside class="sidebar"><div class="side-brand"><span class="brand-mark">M</span><span>MAWARIS<small>LEARNING DASHBOARD</small></span></div><div class="user-mini"><div class="avatar" id="user-avatar">G</div><div><b id="user-name">Guru</b><small id="user-role">Pengajar PAI-BP</small></div></div><nav id="side-nav"></nav><div class="side-bottom"><div class="connection"><span id="connection-dot"></span><span id="connection-text">Belum terhubung</span></div><button class="logout" onclick="logout()"><i data-lucide="log-out"></i> Keluar</button></div></aside>
+<main class="main"><header class="topbar"><div><span class="eyebrow" id="top-eyebrow">RUANG PEMBELAJARAN</span><h2 id="page-title">Overview</h2></div><div class="top-actions"><span class="session-pill" id="session-pill">Belum ada sesi</span><button class="icon-btn" onclick="refreshCurrent()"><i data-lucide="refresh-cw"></i></button></div></header><div id="page-content" class="page-content"></div></main>
+</div>
+<script src="config.js"></script><script src="script.js"></script>
+</body></html>
